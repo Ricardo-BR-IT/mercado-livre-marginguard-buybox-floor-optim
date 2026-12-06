@@ -1,0 +1,27 @@
+{
+  "slug": "mercado-livre-marginguard-buybox-floor-optim",
+  "name": "Mercado Livre MarginGuard & BuyBox Floor Optimizer",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • FinOps & Repricing",
+  "pitch_summary": "Automates real-time net margin calculation by subtracting dynamic Mercado Envios freight, tax brackets (Simples/Lucro Presumido), and platform fees to enforce a hard BuyBox repricing floor. Prevents 'hidden loss' sales by automatically pausing listings that fall below a 12% net contribution margin threshold.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_real_net_margin",
+    "enforce_repricing_floor",
+    "sync_tax_deduction_report"
+  ],
+  "sample_payload": {
+    "listing_id": "MLB123456789",
+    "sale_price": 299.9,
+    "tax_regime": "simples_nacional",
+    "freight_cost_fixed": 18.5,
+    "is_full_fulfillment": true,
+    "min_margin_threshold": 0.12,
+    "apply_auto_pause": true
+  },
+  "scopes": [
+    "read",
+    "write"
+  ],
+  "payment_url": "https://buy.stripe.com/aFaaEZdAt9Ki1lO5bZ9N11z"
+}
